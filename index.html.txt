@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Team Todo App</h1>
+
+<ul id="todoList">
+</ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
